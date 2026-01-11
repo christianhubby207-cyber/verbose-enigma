@@ -1,0 +1,2 @@
+# verbose-enigma
+Verbose -enigma
